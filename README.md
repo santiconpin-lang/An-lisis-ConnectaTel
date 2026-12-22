@@ -72,21 +72,14 @@ Documentación y publicación: organización del análisis en un Jupyter Noteboo
 
 📊 Análisis y visualizaciones
 
-Durante el desarrollo del proyecto se utilizan diferentes herramientas estadísticas y gráficas para comprender el comportamiento de los clientes.
+<img width="588" height="450" alt="Captura de pantalla 2026-12-22 a la(s) 2 07 06 p m" src="https://github.com/user-attachments/assets/081882b3-232f-4be0-bc9a-efef0a40aa3e" />
 
-Entre los análisis realizados se encuentran:
 
-Distribución del consumo de llamadas y mensajes.
+<img width="588" height="450" alt="Captura de pantalla 2026-12-22 a la(s) 2 07 06 p m" src="https://github.com/user-attachments/assets/266da813-aedf-4fb5-98a3-b02e073ae455" />
 
-Comparación del uso entre clientes de México y Colombia.
 
-Análisis del consumo según grupos de edad.
+<img width="586" height="440" alt="Captura de pantalla 2026-12-22 a la(s) 2 08 23 p m" src="https://github.com/user-attachments/assets/781680fb-4bc0-436f-934a-d9d1e4cfd879" />
 
-Comparación de patrones de uso entre los diferentes planes contratados.
-
-Identificación de valores atípicos mediante boxplots.
-
-Análisis de proporciones y distribución de los segmentos de clientes.
 
 📈 Hallazgos principales
 
