@@ -54,21 +54,8 @@ matplotlib
 
 🔄 Flujo general del proyecto
 
-Carga y exploración de datos: importación de los tres datasets y revisión de su estructura, dimensiones y tipos de datos.
+<img width="1536" height="1024" alt="Flujo del proyecto ConnectaTel" src="https://github.com/user-attachments/assets/15e05088-e825-4124-8774-0462b46e3a2a" />
 
-Identificación de problemas de calidad: detección de valores nulos, datos inconsistentes, valores especiales (sentinels) y fechas fuera de rango.
-
-Limpieza y transformación: estandarización de tipos de datos, tratamiento de valores faltantes y corrección de inconsistencias.
-
-Análisis estadístico: cálculo de medidas como media, mediana, percentiles y otras estadísticas descriptivas para comprender el comportamiento de los usuarios.
-
-Visualización y detección de outliers: utilización de histogramas y diagramas de caja (boxplots) para identificar distribuciones, sesgos y valores atípicos.
-
-Segmentación de clientes: clasificación de usuarios según edad, país, plan contratado y patrones de consumo.
-
-Análisis de resultados: identificación de patrones de uso y oportunidades comerciales a partir de los resultados obtenidos.
-
-Documentación y publicación: organización del análisis en un Jupyter Notebook y documentación del proyecto mediante este README para su publicación en GitHub.
 
 📊 Análisis y visualizaciones
 
